@@ -1,5 +1,5 @@
 # happy_birthday
 
-Static birthday page deployed with Cloudflare Wrangler. The site is in `public/`, configured as static assets in `wrangler.jsonc`.
+Static birthday page for Cloudflare and Vercel. The site is in `public/`; Wrangler serves it as static assets, while `vercel.json` points Vercel at the same output directory.
 
-Deploy with `npx wrangler deploy`.
+Deploy to Cloudflare with `npx wrangler deploy`, or connect this repository to Vercel and deploy the `main` branch.
